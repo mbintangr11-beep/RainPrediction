@@ -1,9 +1,3 @@
-"""Nomor 3 - Menentukan model terbaik berdasarkan hasil pengujian (Bintang).
-Kriteria: F1-score tertinggi, kalau seri dipilih AUC tertinggi.
-(Baseline hanya pembanding, tidak ikut dipilih.)
-Jalankan:  python modelTerbaik.py
-Output: model_best.joblib
-"""
 import sys
 
 import joblib
