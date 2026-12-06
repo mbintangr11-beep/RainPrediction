@@ -1,7 +1,3 @@
-"""Nomor 3 - Implementasi Random Forest (Bintang).
-Jalankan setelah logregHujan.py:  python randomForestHujan.py
-Output: model_rf.joblib
-"""
 import sys
 import joblib
 from sklearn.ensemble import RandomForestClassifier
