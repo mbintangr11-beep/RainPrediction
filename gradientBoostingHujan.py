@@ -1,7 +1,3 @@
-"""Nomor 3 - Implementasi Gradient Boosting (Bintang).
-Jalankan setelah logregHujan.py:  python gradientBoostingHujan.py
-Output: model_gb.joblib
-"""
 import sys
 import joblib
 from sklearn.ensemble import GradientBoostingClassifier
