@@ -1,7 +1,3 @@
-"""Nomor 3 - Membuat confusion matrix (Bintang).
-Jalankan:  python confusionMatrix.py
-Output: confusion_matrix.png
-"""
 import sys
 
 import matplotlib
