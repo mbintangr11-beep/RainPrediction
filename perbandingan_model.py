@@ -1,9 +1,3 @@
-"""Nomor 3 - Membandingkan performa 3 algoritma + menghitung
-accuracy, precision, recall, F1-score, dan AUC (Bintang).
-Jalankan setelah logregHujan.py, randomForestHujan.py, gradientBoostingHujan.py:
-    python perbandingan_model.py
-Output: hasil_evaluasi.csv, roc_curve.png
-"""
 import os
 import sys
 
